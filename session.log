@@ -1,0 +1,9 @@
+Script started on 2026-12-06 03:30:29+00:00 [COMMAND="node main.ts; echo "exit=$?"; echo "--- entry.txt ---"; cat /output/entry.txt; echo "--- char count (codepoints) ---"; node -e "const fs=require(\"fs\");const t=fs.readFileSync(\"/output/entry.txt\",\"utf8\").replace(/\n$/,\"\" );console.log(\"codepoints:\",[...t].length,\"bytes:\",Buffer.byteLength(t),\"lines:\",t.split(\"\n\").length,\"whitespace-only:\",!/\\S/.test(t))"" <not executed on terminal>]
+Wrote 155 characters (one line) to /output/entry.txt
+exit=0
+--- entry.txt ---
+The vibe here is a one-line joke with a bouncer: a 199-character guard frisking a single string constant named ENTRY before it may enter /output/entry.txt.
+--- char count (codepoints) ---
+codepoints: 155 bytes: 155 lines: 1 whitespace-only: false
+
+Script done on 2026-12-06 03:30:29+00:00 [COMMAND_EXIT_CODE="0"]
